@@ -4,5 +4,5 @@ let package = Package(
     name: "VivSDK",
     platforms: [.iOS(.v14)],
     products: [.library(name: "VivSDK", targets: ["VivSDK"])],
-    targets: [.binaryTarget(name: "VivSDK", url: "https://github.com/green-got/viv-sdk-ios/releases/download/0.5.0/VivSDK.xcframework.zip", checksum: "2a8bb9e136e5c366cfc5479dd91bfa8d4923d92b81167fd1bdab1ef65da064ce")]
+    targets: [.binaryTarget(name: "VivSDK", url: "https://github.com/green-got/viv-sdk-ios/releases/download/0.6.0/VivSDK.xcframework.zip", checksum: "a3711f35a04cead8fe13fd6dd14a3e1ff2c5c9312c32aed26a3e60af24fbb123")]
 )
